@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T07:44:10.147165",
+  "timestamp": "2026-12-04T16:51:14.962214",
   "channels": [
     {
       "url": "https://t.me/s/v2ray_free_conf",
@@ -8,11 +8,11 @@
         "total_configs": 19,
         "valid_configs": 13,
         "unique_configs": 13,
-        "avg_response_time": 0.38,
+        "avg_response_time": 0.39,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 91.54,
-        "last_success": "2026-12-04T07:43:37.158298"
+        "overall_score": 91.52,
+        "last_success": "2026-12-04T16:50:35.660696"
       }
     },
     {
@@ -33,7 +33,7 @@
       "url": "https://t.me/s/PrivateVPNs",
       "enabled": false,
       "metrics": {
-        "total_configs": 42,
+        "total_configs": 0,
         "valid_configs": 0,
         "unique_configs": 0,
         "avg_response_time": 0,
@@ -50,11 +50,11 @@
         "total_configs": 19,
         "valid_configs": 15,
         "unique_configs": 15,
-        "avg_response_time": 0.33,
+        "avg_response_time": 0.37,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 94.25,
-        "last_success": "2026-12-04T07:43:59.998064"
+        "overall_score": 94.19,
+        "last_success": "2026-12-04T16:51:04.699355"
       }
     },
     {
