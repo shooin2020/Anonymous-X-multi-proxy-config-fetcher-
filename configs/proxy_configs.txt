@@ -1,20 +1,14 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.102.239.195:19999#filembad-86 Need a premium VPN config? Try @failvpn_bot
-
 vless://2caefa39-316a-cdf7-1f98-cfe200000000@8.6.112.9:443?path=%2Fsync&security=tls&encryption=none&insecure=0&host=narcic.narcic.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=narcic.narcic.workers.dev#V-Core-443-Admin
 
-vless://5550d115-b044-5f3b-a6d8-a071f9763cdf@irvn1-auto.pingyab.ir:443?security=tls&alpn=http%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=irvn1-auto.pingyab.ir#filembad-255 Need a premium VPN config? Try @failvpn_bot
+vless://400a9bd2-6399-46c6-9f53-8cb8ffb2ba81@31.58.182.10:443?encryption=none&security=reality&sni=31-58-182-10.sslip.io&fp=chrome&pbk=m0IFq-dqKgxqezj9LVq_lgr3rhL_2BIZHM4C7Jybmwc&sid=011cbb7196964a86&type=grpc&serviceName=grpc&mode=gun#v2ray_configs_pool-184 Need a premium VPN config? Try @failvpn_bot
 
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@23.154.136.150:52014/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=firefox&security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#canfingV2rayNG-285 Need a premium VPN config? Try @failvpn_bot
+vless://609d0ec2-8a51-43b4-aef3-c6a7ed7be273@static.231.249.109.65.clients.your-server.de:443?mode=auto&path=%2Fgxh&security=tls&alpn=h2&encryption=none&insecure=0&host=dediextern.your-server.de&fp=chrome&type=xhttp&allowInsecure=0&sni=static.231.249.109.65.clients.your-server.de#canfingV2rayNG-226 Need a premium VPN config? Try @failvpn_bot
 
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@80.174.120.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#filembad-296 Need a premium VPN config? Try @failvpn_bot
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.164.175.52:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#filembad-252 Need a premium VPN config? Try @failvpn_bot
 
-vless://7b7eb5c3-dc0c-48c4-ac34-1aabea0cbe30@f96eb7fd66d4.salzivo.ir:5530?encryption=none&security=reality&type=tcp&headerType=none&flow=xtls-rprx-vision&sni=ai.android&fp=firefox&pbk=RIItm498OIHvpr_SomXtA6cdYgo7xJ53iTfNAYlLYBY&sid=3b051baf37548734&spx=%2F20a7a565f9ca8c0#filembad-346 Need a premium VPN config? Try @failvpn_bot
+vless://a49614e8-458f-4569-b78f-84b57b1ccfa1@130.78.25.122:443?mode=stream-one&path=%2Fapi%2Fv1%2F3cdf722c&security=reality&encryption=none&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A%221-4%22%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%22600-1200%22%7D%7D&pbk=ZJYLjvTwmkcCN3Hof-lp9YwF-OieEXX7UQxZvcHn8jQ&host=oakvalley.frd21.ru&fp=firefox&spx=%2F&type=xhttp&sni=oakvalley.frd21.ru&sid=87ff95f248dee4a8#filembad-359 Need a premium VPN config? Try @failvpn_bot
 
-vless://7d4a8e01-a063-4745-a791-e24233a14a5d@sg.075661.xyz:47776?security=reality&encryption=none&pbk=-8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=d819a4be9016&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#filembad-349 Need a premium VPN config? Try @failvpn_bot
-
-vless://e3861ee2-1512-496c-bd5f-c49ca2608776@91.98.98.152:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.asus.com&fp=firefox&pbk=GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk&sid=158e0d07275f5969&type=tcp&headerType=none#filembad-454 Need a premium VPN config? Try @failvpn_bot
-
-vless://fc395c50-d45b-40bc-b4f2-1ba5c7e4d17c@m643abhgvf.sodogodping.ir:6520?encryption=none&security=tls&type=ws&headerType=none&path=%2F&host=TunLv.pasarguardspeed.ir&sni=TunLv.pasarguardspeed.ir&fp=chrome#filembad-482 Need a premium VPN config? Try @failvpn_bot
+vless://ecc0e60a-f2cc-4266-8353-b228df89730a@150.241.87.52:443?security=reality&encryption=none&pbk=GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=pl.galacticworld.online#filembad-416 Need a premium VPN config? Try @failvpn_bot
 
 wireguard://0HC0Ce1X5ovT5Wfe7b6zocGqqCs9hhPyLzv4VJrNjHw%3D@162.159.192.18:500?address=172.16.0.2%2F32&reserved=250%2C250%2C194&publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D&mtu=1280&keepalive=5&wnoise=random&wnoisecount=5&wnoisedelay=2-5&wpayloadsize=5-10#MTB 2026-12-19 10:04
 
@@ -27,6 +21,8 @@ wireguard://IOFon8XLydTTb5zEgf1rtk6yKmP32pVY7EhyVOlnc2Q%3D@162.159.195.8:908?add
 wireguard://MC%2BIlaY4A3R8YuW3acN1T%2F0bnjgft%2FruuSs63LRcuH4%3D@162.159.192.11:2408?address=172.16.0.2%2F32&reserved=23%2C0%2C153&publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D&mtu=1280&keepalive=5&wnoise=random&wnoisecount=5&wnoisedelay=2-5&wpayloadsize=5-10#MTB 2026-12-15 18:03
 
 wireguard://MFe%2F25soZqnRN%2BbHT6yZd4Q4Aud%2FQUf2Y59HLAcqAWY%3D@162.159.195.9:2408?address=172.16.0.2%2F32&reserved=50%2C132%2C111&publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D&mtu=1280&keepalive=5&wnoise=random&wnoisecount=5&wnoisedelay=2-5&wpayloadsize=5-10#MTB 2026-12-16 21:03
+
+wireguard://cGflAF7IJIzKKwqPwxgzGmhS6suY95D6WU7KX1gHolA%3D@162.159.192.12:942?address=172.16.0.2%2F32&reserved=210%2C17%2C118&publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D&mtu=1280&keepalive=5&wnoise=random&wnoisecount=5&wnoisedelay=2-5&wpayloadsize=5-10#MTB 2026-12-19 18:04
 
 wireguard://kJ7upJ94CKOBPXBEiadGy8kngKtId1zoa%2FQoB8DCrXE%3D@162.159.195.6:942?address=172.16.0.2%2F32&reserved=167%2C85%2C181&publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D&mtu=1280&keepalive=5&wnoise=random&wnoisecount=5&wnoisedelay=2-5&wpayloadsize=5-10#MTB 2026-12-17 21:03
 
@@ -41,8 +37,6 @@ wireguard://sHdFqbWjSsy07aaRLCm8F3QIJE58ruglY9jOglQkRGA%3D@162.159.195.14:500?ad
 wireguard://sHxo44a0yJaw4EyxWnNkX%2F3iAoMiAaXRB1eR%2FnZC43o%3D@162.159.192.17:908?address=172.16.0.2%2F32&reserved=129%2C208%2C126&publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D&mtu=1280&keepalive=5&wnoise=random&wnoisecount=5&wnoisedelay=2-5&wpayloadsize=5-10#MTB 2026-12-16 18:03
 
 wireguard://sMR%2FoaTXfUJLp8BGTG2UokHVw0YKPbJu6KPo%2Boj29kY%3D@162.159.195.8:942?address=172.16.0.2%2F32&reserved=24%2C191%2C98&publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D&mtu=1280&keepalive=5&wnoise=random&wnoisecount=5&wnoisedelay=2-5&wpayloadsize=5-10#MTB 2026-12-16 10:03
-
-wireguard://uOVnszmzpK30aUY8%2B2r5Uf63kQgEH59WbXDCey5IL0Y%3D@162.159.192.14:2408?address=172.16.0.2%2F32&reserved=154%2C131%2C88&publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D&mtu=1280&keepalive=5&wnoise=random&wnoisecount=5&wnoisedelay=2-5&wpayloadsize=5-10#MTB 2026-12-14 18:02
 
 wireguard://wJKOWqh5zWauMAQys8oPu07nbYWump2mFwU7zfEqQko%3D@162.159.195.7:942?address=172.16.0.2%2F32&reserved=193%2C72%2C160&publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D&mtu=1280&keepalive=5&wnoise=random&wnoisecount=5&wnoisedelay=2-5&wpayloadsize=5-10#MTB 2026-12-15 10:02
 
